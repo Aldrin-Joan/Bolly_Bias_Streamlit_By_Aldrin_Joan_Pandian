@@ -1,7 +1,7 @@
 # modules/data_cleaning.py
-
 import fitz  # PyMuPDF
 import spacy
+from spacy.cli import download
 import pandas as pd
 import re
 from gender_guesser.detector import Detector
